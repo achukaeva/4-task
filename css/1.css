@@ -102,17 +102,11 @@ header {
 }
 
 .text1, .text2 {
-    color: #ddd;
+    color: #aaa;
     font-size: calc(0.5em + 1vw);
-    margin: 10px;
+    margin: 0 px 10 px 10px 20 px;
     flex: 1 1 50%;
     font-family: roboto-light;
-    line-height: 1.6;
-}
-
-.text1 p, .text2 p {
-    margin-top: 15px;
-    color: #aaa;
 }
 
 footer {
